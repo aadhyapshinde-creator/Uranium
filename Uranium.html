@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uranium (U) - Element Information</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a, #1e1e1e);
+            color: #e6e6e6;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        /* Floating Navbar */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(20, 20, 20, 0.95);
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px 0;
+            border-bottom: 1px solid #00ff88;
+            box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #00ff88;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;f5
+        }
+
+        nav a:hover {
+            color: #ffffff;
+            text-shadow: 0 0 8px #00ff88;
+        }
+
+        header {
+            text-align: center;
+            background: linear-gradient(90deg, #2c2c2c, #3d3d3d);
+            color: #00ff88;
+            padding: 80px 20px 40px 20px;
+            font-size: 2.3em;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px #00ff88;
+            margin-top: 50px; /* space for navbar */
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #1b1b1b;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+            padding: 30px 40px;
+            line-height: 1.7;
+        }
+
+        h2 {
+            color: #00ff88;
+            border-bottom: 2px solid #00ff88;
+            padding-bottom: 5px;
+        }
+
+        ul {
+            list-style-type: square;
+            margin-left: 20px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #999;
+            background: #111;
+            border-top: 1px solid #00ff88;
+        }
+
+        /* Back to Top Button */
+        #backToTop {
+            display: none;
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background-color: #00ff88;
+            color: #000;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 18px;
+            font-size: 1em;
+            cursor: pointer;
+            box-shadow: 0 0 10px #00ff88;
+            transition: all 0.3s ease-in-out;
+            font-weight: bold;
+            z-index: 999;
+        }
+
+        #backToTop:hover {
+            background-color: #00cc6a;
+            box-shadow: 0 0 15px #00ff88;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Navigation Bar -->
+    <nav>
+        <a href="#basic">Info</a>
+        <a href="#found">Where Is It Found?</a>
+        <a href="#uses">Uses</a>
+        <a href="#facts">Fun Facts!</a>
+        <a href="#top">Top</a>
+    </nav>
+
+    <header id="top">
+        Uranium (U)
+    </header>
+
+    <section id="basic">
+        <h2>Basic Information</h2>
+        <ul> 
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/HEUraniumC.jpg/250px-HEUraniumC.jpg" alt="Uranium Metal">
+
+            <li><strong>Name:</strong> Uranium</li>
+            <li><strong>Symbol:</strong> U</li>
+            <li><strong>Atomic Number:</strong> 92</li>
+            <li><strong>Atomic Mass:</strong> 238.03 u</li>
+            <li><strong>Element Category:</strong> Actinide (radioactive metal)</li>
+            <li><strong>Appearance:</strong> Silvery-gray metal</li>
+            <li><strong>Discovered by:</strong> Martin Heinrich Klaproth (1789, Germany)</li>
+            <li><strong>Named after:</strong> The planet Uranus</li>
+        </ul>
+    </section>
+
+    <section id="found">
+        <h2>Where Is It Found?</h2>
+        <p>Uranium naturally occurs in small amounts in rocks, soil, and water. It is mainly found in the following countries:</p>
+        <ul>
+            <li>Kazakhstan – <i>world’s largest producer</i></li>
+            <li>Canada</li>
+            <li>Australia</li>
+            <li>Namibia</li>
+            <li>Niger</li>
+        </ul>
+        <p>Common uranium-bearing minerals include:</p>
+        <ul>
+            <li>Pitchblende (Uraninite)</li>
+            <li>Coffinite</li>
+            <li>Carnotite</li>
+        </ul>
+        <p>It is extracted using open-pit, underground, or in-situ leaching methods.</p>
+    </section>
+
+    <section id="uses">
+        <h2>Uses</h2>
+        <ul>
+            <li><strong>Nuclear Power Plants:</strong> Uranium-235 is used as <i>fuel for generating electricity.</i></li>
+            <li><strong>Nuclear Weapons:</strong> Enriched Uranium is used in <i>atomic bombs.</i></li>
+            <li><strong>Radiation Shielding:</strong> Depleted Uranium <i>protects against radiation.</i></li>
+            <li><strong>Military Armor & Ammunition:</strong> Depleted Uranium is used in <i>armour plating and shells.</i></li>
+            <li><strong>Scientific Research:</strong> Used in <i>isotope dating</i> and <i>radiation detectors.</i></li>
+        </ul>
+    </section>
+
+    <section id="facts">
+        <h2>Fun Facts!</h2>
+        <ul>
+            <li>A small piece of Uranium gives off heat because <i>it’s constantly decaying.</i></li>
+            <li>Uranium can boil water — <i>without fire</i> — in nuclear reactors.</li>
+            <li><i>Every rock on Earth contains a trace of uranium</i>, even granite countertops!</li>
+            <li>1 kg of Uranium-235 can release as much energy as <i>1.5 million kg of coal!</i></li>
+            <li>Some spacecrafts use uranium-based generators for <i>deep-space missions.</i></li>
+        </ul>
+    </section>
+
+    <footer>
+        ©Interactive Periodic Table | Uranium | Designed by Aadhya Shinde
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Go to top">⬆ Back to Top</button>
+
+    <script>
+        // Show Back-to-Top button when scrolling
+        const backToTop = document.getElementById("backToTop");
+        window.onscroll = function() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
+        };
+
+        // Smooth scroll to top
+        backToTop.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+
+</body>
+</html>
